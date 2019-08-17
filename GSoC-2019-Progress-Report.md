@@ -2,7 +2,7 @@
 
 ## Phase 1
 
-## Work completed
+## Task completed
 
 ### Angular-CLI: Upgrade Angular-CLI version from 5 to 7 [#125](https://github.com/Cloud-CV/EvalAI-ngx/pull/125#issue-268552574)
 - The project has been upgraded to latest angular-CLI version.
@@ -33,9 +33,6 @@
 
 
 ***
-
-## In Progress:
-
 #### Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139#issue-285628609)
 - Modified login and signup components to make UI similar to current evalAI UI.
 - Added reset-password component reset the password using UI.
