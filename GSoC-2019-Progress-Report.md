@@ -33,14 +33,14 @@
 
 
 ***
-#### Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139#issue-285628609)
+### Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139#issue-285628609)
 - Modified login and signup components to make UI similar to current evalAI UI.
 - Added reset-password component reset the password using UI.
 
 ![Screenshot from 2019-06-05 22-48-40](https://user-images.githubusercontent.com/17106489/59004895-58e45700-87e9-11e9-9173-b2fa020345d6.png)
 ![Screenshot from 2019-06-05 22-49-05](https://user-images.githubusercontent.com/17106489/59004905-600b6500-87e9-11e9-9cf4-a1296743828b.png)
 
-#### Modified homepage [#140](https://github.com/Cloud-CV/EvalAI-ngx/pull/140#issue-285633239)
+### Modified homepage [#140](https://github.com/Cloud-CV/EvalAI-ngx/pull/140#issue-285633239)
 - Modified the home component to make its UI similar to current EvalAI UI.
 
 ![Screenshot from 2019-06-05 22-01-50](https://user-images.githubusercontent.com/17106489/59005824-f9884600-87ec-11e9-9baf-6c70dc87cfa1.png)
