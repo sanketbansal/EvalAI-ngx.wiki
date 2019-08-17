@@ -1,1 +1,1 @@
-Welcome to the EvalAI-ngx wiki!
+Welcome to the EvalAI-ngx and EvalAI wiki!
