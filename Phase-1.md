@@ -1,7 +1,3 @@
-# GSoC 2019 - Progress Report
-
-## Phase 1
-
 ## Task completed
 
 ### 1. Angular-CLI: Upgrade Angular-CLI version from 5 to 7 [#125](https://github.com/Cloud-CV/EvalAI-ngx/pull/125#issue-268552574)
