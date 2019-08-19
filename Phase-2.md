@@ -35,3 +35,7 @@ rest data remains inside collapsible.
 
 ### 7. Stop participation in the challenge [#189](https://github.com/Cloud-CV/EvalAI-ngx/pull/189)
 - Added feature to stop participation in the challenge by the challenge host.
+
+### 8. Toggle leaderboard visibility
+- Added feature to toggle the leaderboard visibility from the challenge phase component by the challenge host.
+![toggleleaderboard](https://user-images.githubusercontent.com/17106489/63299397-ae39eb80-c2a3-11e9-8c8f-cd91f81efe13.gif)
