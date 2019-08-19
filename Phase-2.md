@@ -32,3 +32,6 @@ rest data remains inside collapsible.
 
 ### 6. Collapsible table UI feature for view all submission [#196](https://github.com/Cloud-CV/EvalAI-ngx/pull/196)
 - Added feature for the viewAllChallengeSubmission component to make table collapsible.
+
+### 7. Stop participation in the challenge [#189](https://github.com/Cloud-CV/EvalAI-ngx/pull/189)
+- Added feature to stop participation in the challenge by the challenge host.
