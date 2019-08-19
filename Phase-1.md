@@ -43,13 +43,16 @@
 ![Screenshot from 2019-06-05 22-01-58](https://user-images.githubusercontent.com/17106489/59005833-04db7180-87ed-11e9-900c-1187d661d191.png)
 ![Screenshot from 2019-06-05 22-02-05](https://user-images.githubusercontent.com/17106489/59005840-102e9d00-87ed-11e9-8694-220e69de9541.png)
 
-### 5. Modified dashboard page [#141](https://github.com/Cloud-CV/EvalAI-ngx/pull/141#issue-285647326)
+### 5. Added side bar component [#159](https://github.com/Cloud-CV/EvalAI-ngx/pull/159)
+- Added side bar as utility component for the side bar in the Dashboard UI.
+
+### 6. Modified dashboard page [#141](https://github.com/Cloud-CV/EvalAI-ngx/pull/141#issue-285647326)
 - Modified dashboard page UI to make it similar to the current EvalAI UI.
 - Dashboard-content component added for specific dashboard functionality in the dashboard UI.
 ![Screenshot from 2019-06-06 00-30-19](https://user-images.githubusercontent.com/17106489/59008724-30645900-87f9-11e9-92b9-11e8eb59d1eb.png)
 
 
-### 6. Modified challenge list [#143](https://github.com/Cloud-CV/EvalAI-ngx/pull/143#issue-287186483)
+### 7. Modified challenge list [#143](https://github.com/Cloud-CV/EvalAI-ngx/pull/143#issue-287186483)
 - Challenge list HTML file modified to make its UI similar to the current EvalAI application.
 - Modified logic to display hosted challenges UI.
 - Challenege list styles are changed by using the styles ported from current EvalAI project.
@@ -61,7 +64,7 @@
 
 ![Screenshot from 2019-06-12 14-47-47](https://user-images.githubusercontent.com/17106489/59377889-1c50b800-8d21-11e9-8267-bd99241fe02d.png)
 
-### 7. Modified team list component to view/create teams [#149](https://github.com/Cloud-CV/EvalAI-ngx/pull/149#issue-288630684)
+### 8. Modified team list component to view/create teams [#149](https://github.com/Cloud-CV/EvalAI-ngx/pull/149#issue-288630684)
 - Modified the UI to look similar to the current EvalAI application.
 - Changes made in logic to create and select the host team to create challenge.
 - Changes made in loader UI to show status of the application processing.
