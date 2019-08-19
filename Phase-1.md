@@ -1,4 +1,4 @@
-## Task completed
+## Tasks completed
 
 ### 1. Angular-CLI: Upgrade Angular-CLI version from 5 to 7 [#125](https://github.com/Cloud-CV/EvalAI-ngx/pull/125#issue-268552574)
 - The project has been upgraded to latest angular-CLI version.
