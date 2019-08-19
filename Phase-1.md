@@ -1,12 +1,12 @@
 ## Tasks completed
 
-### 1. Angular-CLI: Upgrade Angular-CLI version from 5 to 7 [#125](https://github.com/Cloud-CV/EvalAI-ngx/pull/125#issue-268552574)
+### 1. Angular-CLI: Upgrade Angular-CLI version from 5 to 7 [#125](https://github.com/Cloud-CV/EvalAI-ngx/pull/125)
 - The project has been upgraded to latest angular-CLI version.
 - Required config files have been updated according to the latest version.
 - Angular version related bug present in api.service.ts has been removed.
 - The test cases have been modified to solve the issues of fake routing.
 
-### 2. Visible scroll-top button and smooth scroll on privacy-policy page [#111](https://github.com/Cloud-CV/EvalAI-ngx/pull/111#issue-261875265)
+### 2. Visible scroll-top button and smooth scroll on privacy-policy page [#111](https://github.com/Cloud-CV/EvalAI-ngx/pull/111)
 **For issue 106:**
 - Added Z index value to the scroll top button.
 - Reduce the z-index valu of the footer to 0.
@@ -29,14 +29,14 @@
 
 
 ***
-### 3. Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139#issue-285628609)
+### 3. Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139)
 - Modified login and signup components to make UI similar to current evalAI UI.
 - Added reset-password component reset the password using UI.
 
 ![Screenshot from 2019-06-05 22-48-40](https://user-images.githubusercontent.com/17106489/59004895-58e45700-87e9-11e9-9173-b2fa020345d6.png)
 ![Screenshot from 2019-06-05 22-49-05](https://user-images.githubusercontent.com/17106489/59004905-600b6500-87e9-11e9-9cf4-a1296743828b.png)
 
-### 4. Modified homepage [#140](https://github.com/Cloud-CV/EvalAI-ngx/pull/140#issue-285633239)
+### 4. Modified homepage [#140](https://github.com/Cloud-CV/EvalAI-ngx/pull/140)
 - Modified the home component to make its UI similar to current EvalAI UI.
 
 ![Screenshot from 2019-06-05 22-01-50](https://user-images.githubusercontent.com/17106489/59005824-f9884600-87ec-11e9-9baf-6c70dc87cfa1.png)
@@ -46,13 +46,13 @@
 ### 5. Added side bar component [#159](https://github.com/Cloud-CV/EvalAI-ngx/pull/159)
 - Added side bar as utility component for the side bar in the Dashboard UI.
 
-### 6. Modified dashboard page [#141](https://github.com/Cloud-CV/EvalAI-ngx/pull/141#issue-285647326)
+### 6. Modified dashboard page [#141](https://github.com/Cloud-CV/EvalAI-ngx/pull/141)
 - Modified dashboard page UI to make it similar to the current EvalAI UI.
 - Dashboard-content component added for specific dashboard functionality in the dashboard UI.
 ![Screenshot from 2019-06-06 00-30-19](https://user-images.githubusercontent.com/17106489/59008724-30645900-87f9-11e9-92b9-11e8eb59d1eb.png)
 
 
-### 7. Modified challenge list [#143](https://github.com/Cloud-CV/EvalAI-ngx/pull/143#issue-287186483)
+### 7. Modified challenge list [#143](https://github.com/Cloud-CV/EvalAI-ngx/pull/143)
 - Challenge list HTML file modified to make its UI similar to the current EvalAI application.
 - Modified logic to display hosted challenges UI.
 - Challenege list styles are changed by using the styles ported from current EvalAI project.
@@ -63,11 +63,3 @@
 ![Screenshot from 2019-06-11 13-01-30](https://user-images.githubusercontent.com/17106489/59292462-24d6bf00-8c4b-11e9-8302-0684ef335009.png)
 
 ![Screenshot from 2019-06-12 14-47-47](https://user-images.githubusercontent.com/17106489/59377889-1c50b800-8d21-11e9-8267-bd99241fe02d.png)
-
-### 8. Modified team list component to view/create teams [#149](https://github.com/Cloud-CV/EvalAI-ngx/pull/149#issue-288630684)
-- Modified the UI to look similar to the current EvalAI application.
-- Changes made in logic to create and select the host team to create challenge.
-- Changes made in loader UI to show status of the application processing.
-- Changes made in logic to create/ select team for participation in challenge.
-![Screenshot from 2019-06-16 10-44-43](https://user-images.githubusercontent.com/17106489/59565856-3f7fae00-9026-11e9-9d99-4031927ade97.png)
-![Screenshot from 2019-06-16 10-44-56](https://user-images.githubusercontent.com/17106489/59565862-49091600-9026-11e9-8a38-045e04564ed1.png)
