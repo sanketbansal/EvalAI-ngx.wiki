@@ -7,3 +7,25 @@
 ### 2. Export specific fields [#192](https://github.com/Cloud-CV/EvalAI-ngx/pull/192)
 - Added feature to export specific fields of all submissions.
 ![Screenshot from 2019-07-27 08-54-36](https://user-images.githubusercontent.com/17106489/61994730-5fa28400-b04c-11e9-8dcc-36cd7679d700.png)
+
+### 3. Unique link for filtered leaderboard entries [#205](https://github.com/Cloud-CV/EvalAI-ngx/pull/205)
+- Added feature to filter the leaderboard entry on the basis of the day and make a unique link for that filtrered leaderboard.
+![uniqueleaderboard](https://user-images.githubusercontent.com/17106489/63229786-3a7bde00-c1d2-11e9-85dc-675df98a402a.gif)
+
+### 4. Collapsible leaderboard-table UI [#206](https://github.com/Cloud-CV/EvalAI-ngx/pull/206)
+- Modified the leaderboard table into collapsible one.
+- Added Method name, Method Description, Project URL, Publication URL into collapsible UI.
+![tableleaderboard](https://user-images.githubusercontent.com/17106489/63230970-cac21f00-c1e2-11e9-9b97-93050aecaa96.gif)
+
+### 5. Added test cases [#204](https://github.com/Cloud-CV/EvalAI-ngx/pull/204)
+Added test cases for
+- Login component.
+- Signup component.
+- Reset password component.
+- Host analytics component.
+- Reset password confirm component.
+- Verify email component.
+- Challenge create component.
+- Dashboard-content component.
+- Challenge list component.
+- Team list component.
