@@ -29,37 +29,31 @@
 
 
 ***
-### 3. Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139)
+### 2. Pre commit hook [#165](https://github.com/Cloud-CV/EvalAI-ngx/pull/165)
+- Added pre-commit package for creating pre-commit hooks using package.json
+- Added pre-commit hook for linitng.
+
+### 3. Added base styles [#182](https://github.com/Cloud-CV/EvalAI-ngx/pull/182)
+- Added base styles required for different components in the project.
+
+### 4. Modified the Auth pages [#139](https://github.com/Cloud-CV/EvalAI-ngx/pull/139)
 - Modified login and signup components to make UI similar to current evalAI UI.
 - Added reset-password component reset the password using UI.
 
 ![Screenshot from 2019-06-05 22-48-40](https://user-images.githubusercontent.com/17106489/59004895-58e45700-87e9-11e9-9173-b2fa020345d6.png)
 ![Screenshot from 2019-06-05 22-49-05](https://user-images.githubusercontent.com/17106489/59004905-600b6500-87e9-11e9-9cf4-a1296743828b.png)
 
-### 4. Modified homepage [#140](https://github.com/Cloud-CV/EvalAI-ngx/pull/140)
+### 5. Modified homepage [#140](https://github.com/Cloud-CV/EvalAI-ngx/pull/140)
 - Modified the home component to make its UI similar to current EvalAI UI.
 
 ![Screenshot from 2019-06-05 22-01-50](https://user-images.githubusercontent.com/17106489/59005824-f9884600-87ec-11e9-9baf-6c70dc87cfa1.png)
 ![Screenshot from 2019-06-05 22-01-58](https://user-images.githubusercontent.com/17106489/59005833-04db7180-87ed-11e9-900c-1187d661d191.png)
 ![Screenshot from 2019-06-05 22-02-05](https://user-images.githubusercontent.com/17106489/59005840-102e9d00-87ed-11e9-8694-220e69de9541.png)
 
-### 5. Added side bar component [#159](https://github.com/Cloud-CV/EvalAI-ngx/pull/159)
+### 6. Added side bar component [#159](https://github.com/Cloud-CV/EvalAI-ngx/pull/159)
 - Added side bar as utility component for the side bar in the Dashboard UI.
 
-### 6. Modified dashboard page [#141](https://github.com/Cloud-CV/EvalAI-ngx/pull/141)
+### 7. Modified dashboard page [#141](https://github.com/Cloud-CV/EvalAI-ngx/pull/141)
 - Modified dashboard page UI to make it similar to the current EvalAI UI.
 - Dashboard-content component added for specific dashboard functionality in the dashboard UI.
 ![Screenshot from 2019-06-06 00-30-19](https://user-images.githubusercontent.com/17106489/59008724-30645900-87f9-11e9-92b9-11e8eb59d1eb.png)
-
-
-### 7. Modified challenge list [#143](https://github.com/Cloud-CV/EvalAI-ngx/pull/143)
-- Challenge list HTML file modified to make its UI similar to the current EvalAI application.
-- Modified logic to display hosted challenges UI.
-- Challenege list styles are changed by using the styles ported from current EvalAI project.
-- Publiclist component and challenge card component are also modified correspondingly.
-- Some utility component like side-bar and dash-footer component have been added.
-![Screenshot from 2019-06-11 13-01-23](https://user-images.githubusercontent.com/17106489/59292429-0ec8fe80-8c4b-11e9-9918-46aec6a7f0c4.png)
-
-![Screenshot from 2019-06-11 13-01-30](https://user-images.githubusercontent.com/17106489/59292462-24d6bf00-8c4b-11e9-8302-0684ef335009.png)
-
-![Screenshot from 2019-06-12 14-47-47](https://user-images.githubusercontent.com/17106489/59377889-1c50b800-8d21-11e9-8267-bd99241fe02d.png)
