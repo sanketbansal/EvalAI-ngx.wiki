@@ -30,3 +30,10 @@ Added new test cases for
 - Challenge list component.
 - Team list component.
 - Increased code-coverage from 51% to 68%.
+
+## Tasks in progress
+### 1. Create new analytics dashboard
+- Creating a new analytics dashboard for rank and submission analysis of participant and host.
+- Required [APIs](https://docs.google.com/document/d/1wyfwp9t0znPdWzyYGbNvQFCo_2xfLhNZAK4quKN-2RQ/edit?usp=sharing) for analytics .
+- Desired UI of Dashboard analytics.
+![dashboard-analytics](https://user-images.githubusercontent.com/17106489/63463716-be7cd280-c42b-11e9-94bd-40f6cef42536.png)
