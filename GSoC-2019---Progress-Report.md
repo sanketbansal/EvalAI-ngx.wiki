@@ -7,3 +7,4 @@ Following Wiki pages provide details about the work done during the GSoC 2019 wh
 
 Useful links
 - [GSoC- Final presentation](https://docs.google.com/presentation/d/1muHMBLR25H0Ox7c7IS5BjTO0HlSfYTMDRndV89LPu0E/edit?usp=sharing)
+- [Contributions](https://github.com/Cloud-CV/EvalAI-ngx/commits?author=sanketbansal)
