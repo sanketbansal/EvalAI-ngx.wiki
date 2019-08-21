@@ -18,7 +18,7 @@
 ![tableleaderboard](https://user-images.githubusercontent.com/17106489/63230970-cac21f00-c1e2-11e9-9b97-93050aecaa96.gif)
 
 ### 5. Added test cases [#204](https://github.com/Cloud-CV/EvalAI-ngx/pull/204)
-Added test cases for
+Added new test cases for
 - Login component.
 - Signup component.
 - Reset password component.
@@ -29,3 +29,4 @@ Added test cases for
 - Dashboard-content component.
 - Challenge list component.
 - Team list component.
+- Increased code-coverage from 51% to 68%.
