@@ -4,3 +4,6 @@ Following Wiki pages provide details about the work done during the GSoC 2019 wh
 - Details of each contribution along with the PR.
 - Status of the contributions.
 - About the work which is in progress.
+
+Useful links
+- [GSoC- Final presentation](https://docs.google.com/presentation/d/1muHMBLR25H0Ox7c7IS5BjTO0HlSfYTMDRndV89LPu0E/edit?usp=sharing)
