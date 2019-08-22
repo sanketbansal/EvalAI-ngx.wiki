@@ -119,6 +119,8 @@ rest data remains inside collapsible.
 
 ### 1. Make all submissions public in challenge by the host [#188](https://github.com/Cloud-CV/EvalAI-ngx/pull/188)
 - Added feature in challenge component for the host to make all submissions of the challenge public.
+- Fixed the issue in the API to allow the host update visbility of any submission of the challenge [#2424](https://github.com/Cloud-CV/EvalAI/pull/2424).
+
 ![Screenshot from 2019-07-25 09-17-54](https://user-images.githubusercontent.com/17106489/61877488-1f60cb80-aebd-11e9-9bab-7855f5783d50.png)
 
 ### 2. Export specific fields [#192](https://github.com/Cloud-CV/EvalAI-ngx/pull/192)
