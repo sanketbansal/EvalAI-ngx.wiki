@@ -148,7 +148,7 @@ Added new test cases for
 - Dashboard-content component.
 - Challenge list component.
 - Team list component.
-- Increased code-coverage from 51% to 68%.
+- Increased code-coverage from 51% to 63.4%.
 
 ## Tasks in progress
 ### 1. Create new analytics dashboard
